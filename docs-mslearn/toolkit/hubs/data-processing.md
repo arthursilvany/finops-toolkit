@@ -3,7 +3,7 @@ title: FinOps hubs data processing
 description: Learn how FinOps hubs process data, including scope setup, data normalization, and optimization, to enhance cost management and analysis.
 author: flanakin
 ms.author: micflan
-ms.date: 04/01/2026
+ms.date: 12/30/2026
 ms.topic: concept-article
 ms.service: finops
 ms.subservice: finops-toolkit
@@ -117,6 +117,8 @@ The following datasets were accounted for in the design, but are not natively su
 - Google Cloud Platform (GCP) FOCUS 1.0
 - Oracle Cloud Infrastructure (OCI) FOCUS 1.0
 - Tencent Cloud FOCUS 1.0
+
+For a step-by-step Google Cloud pilot, see [Integrate Google Cloud costs with FinOps hubs](configure-google-cloud.md).
 
 Transforms:
 

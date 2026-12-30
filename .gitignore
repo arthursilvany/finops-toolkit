@@ -387,3 +387,9 @@ src/templates/finops-hub-copilot-studio/knowledge/query-catalog.md
 todo/
 done/
 release/scloud-occurrence-report.md
+
+# Customer engagement artifacts (never part of the toolkit)
+prodam-cost-reconciliation/
+
+# Playwright MCP browser artifacts
+.playwright-mcp/
